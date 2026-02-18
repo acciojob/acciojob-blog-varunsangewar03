@@ -1,1 +1,36 @@
 /*  your css code here. If applicable */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.main-heading {
+    text-align: center;
+}
+
+.blog-heading {
+    color: purple;
+}
+
+.blog-container {
+    width: 60%;
+}
+
+.blog-card {
+    margin-bottom: 30px;
+}
+
+.blog-card img {
+    width: 300px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.blog-card a {
+    color: blue;
+    text-decoration: underline;
+}
+
+.blog-card p {
+    font-size: 14px;
+}
